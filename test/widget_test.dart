@@ -7,13 +7,12 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-
-import 'package:hikmah_halqah_manager/main.dart';
+import 'package:hikmah_halqah_manager/app/app.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(const HikmahApp());
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);
