@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../admin/presentation/screens/admin_dashboard_screen.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/widgets/app_logo.dart';
@@ -34,9 +35,10 @@ class _LoginScreenState extends State<LoginScreen> {
     if (!_formKey.currentState!.validate()) return;
 
     // Temporary login
-    ScaffoldMessenger.of(
+    Navigator.pushReplacement(
       context,
-    ).showSnackBar(const SnackBar(content: Text("Login successful (Demo)")));
+      MaterialPageRoute(builder: (_) => const AdminDashboardScreen()),
+    );
 
     // TODO:
     // Firebase Authentication

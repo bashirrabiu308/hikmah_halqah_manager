@@ -28,7 +28,7 @@ class WelcomeScreen extends StatelessWidget {
                     borderRadius: BorderRadius.circular(30),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withOpacity(.15),
+                        color: Colors.black.withValues(alpha: .15),
                         blurRadius: 20,
                         offset: const Offset(0, 10),
                       ),
@@ -175,7 +175,7 @@ class WelcomeScreen extends StatelessWidget {
         children: [
           CircleAvatar(
             radius: 22,
-            backgroundColor: AppColors.primary.withOpacity(.1),
+            backgroundColor: AppColors.primary.withValues(alpha: .1),
             child: Icon(icon, color: AppColors.primary),
           ),
           const SizedBox(width: 15),
